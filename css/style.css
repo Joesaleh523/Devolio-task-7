@@ -1,0 +1,159 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+  height: 500vh;
+    background-color: #f5f5f5;
+}
+section{
+    padding-bottom: 70px;
+}
+
+nav{
+    background-color: rgb(0, 0, 0);
+    font-size: 18px;
+}
+.nav-item .nav-link{
+    color: white;
+    position: relative;
+
+}
+.container .navbar-brand{
+color: white;
+}
+nav .nav-item .nav-link:hover:after{
+    
+   content: '';
+position: absolute;
+width: 45px;
+height: 2px;
+top: 35px;
+left: 10px;
+background-color: #f5f5f5;
+}
+
+
+
+header{
+    background-image: url(../images/hero-bg.jpg);
+background-position: center;
+background-size: cover;
+}
+header .layer{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+header .layer .k{
+    font-size: 70px;
+}
+
+.col-md-6 p{
+    font-weight: 100px;
+    color:  rgb(135, 135, 135)
+} 
+.mb-3k{
+    position: relative;
+}
+.mb-3k::after{
+content: '';
+position: absolute;
+left:-1px;
+bottom: -5px;
+background-color:  #0078ff;
+width: 100px;   
+height: 4px;
+}
+.carousel-indicators [data-bs-target] {
+width: 20px;
+height: 20px;
+border-radius: 50%;
+
+}
+.section{
+height: 100%;
+width: 100%;
+    background-image:linear-gradient(rgba(0, 0, 255, 0.122),rgba(0, 0, 255, 0.33)) , url(../images/post-3.jpg);
+   background-position: center;
+   background-size: cover;
+}
+
+
+
+/* ------------ */
+.title{
+    position: relative;
+}
+ .title::after{
+    content: '';
+position: absolute;
+width: 40px;
+height: 4px;
+background-color: #0078ff;
+top: 95px;
+left:49%;
+}
+.ok span{
+    color: #0078ff;
+}
+.sora{
+
+    transition: all,0.5s;
+    cursor: pointer;
+
+}
+.sora:hover{
+    transform: scale(1.1  );
+    max-width: 100%;
+
+
+}
+.card-group .card .card-footer img{
+    width: 10%;
+}
+.background{
+    background-image:linear-gradient(rgba(0, 92, 142, 0.742),rgba(0, 92, 142, 0.742)) , url(../images/overlay-bg.jpg);
+    background-attachment:local;
+    background-position: center;
+    background-size: cover;
+    backface-visibility: visible;
+    height: 70vh;
+} 
+/* --------------------start footer-------------------------------- */
+footer{
+    height: 20%;
+    background-image:linear-gradient(rgba(0, 213, 255, 0.497),rgba(0, 0, 255, 0.585)) , url(../images/overlay-bg.jpg);
+}
+footer h1{
+    position: relative;
+}
+footer h1::after{
+    content: '';
+    background-color: #0078ff;
+    position: absolute;
+    width: 80px;
+top: 50px;
+left: 0px;
+    height: 3px;
+}
+footer .container{
+   position: absolute;
+margin-top: 100px;
+   left: 100px;
+}
+
+
+.icon{
+    z-index: 1;
+    text-align: center;
+    background-color: #0078ff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+
+    color: white;
+}
+.fixed-bottom{
+    left: 97%;
+    cursor: pointer;
+    margin-bottom:5px ;
+  
+    
+}
